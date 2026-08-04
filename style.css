@@ -1,0 +1,295 @@
+/* ===== CONFIGURAÇÕES GERAIS ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#eef2f7;
+    color:#333;
+}
+
+/* ===== CABEÇALHO ===== */
+
+header{
+    background:#0f2a6b;
+    color:white;
+    text-align:center;
+    padding:25px;
+    box-shadow:0 3px 10px rgba(0,0,0,.2);
+}
+
+header h1{
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+}
+
+/* ===== CONTEÚDO ===== */
+
+main{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+}
+
+/* ===== DASHBOARD ===== */
+
+.dashboard{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    margin-bottom:35px;
+
+}
+
+.card{
+
+    background:white;
+    border-radius:12px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 5px 12px rgba(0,0,0,.08);
+
+}
+
+.card h3{
+
+    color:#0f2a6b;
+    margin-bottom:15px;
+
+}
+
+.card span{
+
+    font-size:32px;
+    font-weight:bold;
+    color:#2f6fed;
+
+}
+
+/* ===== FORMULÁRIO ===== */
+
+.cadastro{
+
+    background:white;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 5px 12px rgba(0,0,0,.08);
+
+}
+
+.cadastro h2{
+
+    margin-bottom:25px;
+    color:#0f2a6b;
+
+}
+
+label{
+
+    display:block;
+    margin-top:18px;
+    margin-bottom:8px;
+    font-weight:bold;
+
+}
+
+input{
+
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+
+}
+
+input:focus{
+
+    border-color:#2f6fed;
+    outline:none;
+
+}
+
+button{
+
+    width:100%;
+    margin-top:30px;
+    padding:15px;
+    background:#2f6fed;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#154dc9;
+
+}
+
+/* ===== LISTA ===== */
+
+.lista{
+
+    margin-top:40px;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 12px rgba(0,0,0,.08);
+
+}
+
+.lista h2{
+
+    margin-bottom:20px;
+    color:#0f2a6b;
+
+}
+
+#pesquisa{
+
+    margin-bottom:20px;
+
+}
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+
+}
+
+thead{
+
+    background:#2f6fed;
+    color:white;
+
+}
+
+th, td{
+
+    padding:15px;
+    text-align:left;
+    border-bottom:1px solid #ddd;
+
+}
+
+tbody tr:hover{
+
+    background:#f5f8ff;
+
+}
+
+/* ===== RESPONSIVO ===== */
+
+@media(max-width:900px){
+
+    .dashboard{
+
+        grid-template-columns:1fr;
+
+    }
+
+select{
+
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+    background:white;
+
+}
+
+select:focus{
+
+    border-color:#2f6fed;
+    outline:none;
+
+}
+
+/* ============================= */
+/* TOPO */
+/* ============================= */
+
+.topo-info{
+
+    width:90%;
+    max-width:1200px;
+
+    margin:20px auto;
+
+}
+
+#dataHora{
+
+    display:block;
+
+    text-align:right;
+
+    color:#666;
+
+    font-weight:bold;
+
+    margin-bottom:15px;
+
+}
+
+/* ============================= */
+/* MENSAGEM */
+/* ============================= */
+
+#mensagem{
+
+    display:none;
+
+    background:#28a745;
+
+    color:white;
+
+    padding:15px;
+
+    border-radius:8px;
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+    font-weight:bold;
+
+}
+
+/* ============================= */
+/* RODAPÉ */
+/* ============================= */
+
+footer{
+
+    margin-top:60px;
+
+    background:#0f2a6b;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    font-size:15px;
+
+}
+
+}
